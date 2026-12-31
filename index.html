@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KURA — Politique de confidentialité et Conditions d'utilisation</title>
+<meta name="description" content="KURA — Politique de confidentialité et Conditions d'utilisation / Privacy Policy and Terms of Service / Política de privacidad y Condiciones de uso / سياسة الخصوصية وشروط الاستخدام." />
+<meta name="theme-color" content="#0B120E" />
+<!-- KURA — page légale (FR/EN/ES/AR). Logo attendu : logo-kura.png dans le même dossier. -->
+<style>
+  :root {
+    --bg: #0B120E;
+    --card: #131E18;
+    --card-2: #182620;
+    --border: rgba(52, 211, 153, 0.16);
+    --border-soft: rgba(255, 255, 255, 0.07);
+    --text: #E8F3ED;
+    --muted: #9DB3A8;
+    --accent: #34D399;
+    --accent-2: #10B981;
+    --warn: #F5B544;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 520px at 50% -140px, rgba(16, 185, 129, 0.14), transparent 70%), var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 64px; }
+
+  /* ---------- En-tête ---------- */
+  header.top {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(11, 18, 14, 0.88);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .top-inner { max-width: 860px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 260px; }
+  .brand img { width: 44px; height: 44px; border-radius: 12px; object-fit: contain; background: var(--card); border: 1px solid var(--border); flex: none; }
+  .brand h1 { margin: 0; font-size: 17px; line-height: 1.25; font-weight: 800; letter-spacing: -0.01em; }
+    .brand h1 small { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+
+  .lang-toggle { display: inline-flex; padding: 3px; gap: 2px; background: var(--card); border: 1px solid var(--border); border-radius: 999px; flex: none; }
+  .lang-toggle button {
+    appearance: none; border: 0; background: transparent; color: var(--muted);
+    font: inherit; font-size: 13.5px; font-weight: 700; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    transition: background .15s, color .15s; white-space: nowrap;
+  }
+  .lang-toggle button[aria-pressed="true"] { background: linear-gradient(135deg, var(--accent-2), var(--accent)); color: #04130C; }
+  .lang-toggle button:focus-visible, .quick a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  nav.quick { max-width: 860px; margin: 0 auto; padding: 0 16px 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav.quick a {
+    text-decoration: none; font-size: 13.5px; font-weight: 700; color: var(--text);
+    padding: 8px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--border-soft);
+    transition: border-color .15s, color .15s;
+  }
+  nav.quick a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- Contenu ---------- */
+  main { padding-top: 24px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 22px 22px; margin: 0 0 18px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22); }
+  .intro { background: linear-gradient(180deg, var(--card-2), var(--card)); }
+  .intro p:first-child { margin-top: 0; font-size: 17px; }
+  .intro p:last-child { margin-bottom: 0; color: var(--muted); font-size: 14.5px; }
+  .legal h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.25; letter-spacing: -0.02em; color: var(--accent); }
+  .legal h3 { margin: 26px 0 8px; font-size: 16.5px; line-height: 1.35; color: var(--text); }
+  .legal h3::before { content: ""; display: inline-block; width: 4px; height: 14px; margin-right: 9px; border-radius: 2px; background: var(--accent-2); vertical-align: -1px; }
+  .legal p { margin: 0 0 12px; color: #CFE0D7; }
+  .legal ul { margin: 0 0 14px; padding-left: 20px; color: #CFE0D7; }
+  .legal li { margin: 0 0 8px; }
+  .legal li::marker { color: var(--accent-2); }
+  .legal strong { color: var(--text); }
+  .table-wrap { overflow-x: auto; margin: 6px 0 14px; border: 1px solid var(--border-soft); border-radius: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+  th, td { text-align: left; padding: 11px 14px; vertical-align: top; border-bottom: 1px solid var(--border-soft); }
+  th { background: var(--card-2); color: var(--accent); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 700; color: var(--text); white-space: nowrap; }
+
+  .ph { background: rgba(245, 181, 68, 0.18); color: var(--warn); border-radius: 6px; padding: 1px 6px; font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 12px 0 0; }
+
+  /* ---------- Langue (FR par défaut) : FR / EN / ES / AR ---------- */
+  [data-l], nav.quick[data-l] { display: none; }
+  html[data-lang="fr"] [data-l="fr"], html[data-lang="en"] [data-l="en"],
+  html[data-lang="es"] [data-l="es"], html[data-lang="ar"] [data-l="ar"] { display: block; }
+  html[data-lang="fr"] nav.quick[data-l="fr"], html[data-lang="en"] nav.quick[data-l="en"],
+  html[data-lang="es"] nav.quick[data-l="es"], html[data-lang="ar"] nav.quick[data-l="ar"] { display: flex; }
+  /* Sans JavaScript : tout est visible */
+  .no-js [data-l] { display: block !important; }
+  .no-js nav.quick[data-l] { display: flex !important; }
+
+  /* ---------- Arabe : RTL uniquement sur les textes (la barre de langue et le formulaire restent stables) ---------- */
+  .legal[dir="rtl"] ul { padding-left: 0; padding-right: 20px; }
+  .legal[dir="rtl"] h3::before { margin-right: 0; margin-left: 9px; }
+  .legal[dir="rtl"] th, .legal[dir="rtl"] td { text-align: right; }
+  .legal[dir="rtl"] h2, .legal[dir="rtl"] h3, .legal[dir="rtl"] p, .legal[dir="rtl"] li { letter-spacing: 0; }
+  .legal[dir="rtl"] th { text-transform: none; letter-spacing: 0; font-size: 13.5px; }
+  [lang="ar"] { line-height: 1.8; }
+  #reset-card [dir="rtl"] { text-align: right; }
+  #reset-card label[dir="rtl"] { letter-spacing: 0; text-transform: none; font-size: 13px; }
+
+
+  /* ---------- Réinitialisation du mot de passe (affichée uniquement via un lien Supabase) ---------- */
+  #reset-card { display: none; max-width: 460px; margin: 28px auto 18px; }
+  html.reset-mode #reset-card { display: block; }
+  html.reset-mode main, html.reset-mode footer, html.reset-mode nav.quick { display: none !important; }
+  #reset-card h2 { margin: 0 0 6px; font-size: 22px; line-height: 1.25; color: var(--accent); }
+  #reset-card p { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; }
+  #reset-card label { display: block; margin: 12px 0 6px; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .pw-wrap { display: flex; align-items: center; background: rgba(255,255,255,.05); border: 1px solid var(--border-soft); border-radius: 14px; padding: 0 6px 0 14px; transition: border-color .15s; }
+  .pw-wrap:focus-within { border-color: var(--accent); }
+  .pw-wrap input { flex: 1; min-width: 0; height: 50px; background: transparent; border: 0; outline: 0; color: var(--text); font: inherit; font-size: 16px; }
+  .pw-wrap button { background: transparent; border: 0; color: var(--muted); font: inherit; font-size: 12.5px; font-weight: 700; padding: 10px; cursor: pointer; }
+  #reset-submit { width: 100%; margin-top: 18px; height: 52px; border: 0; border-radius: 16px; cursor: pointer; font: inherit; font-size: 16px; font-weight: 800; color: #06140D; background: linear-gradient(135deg, var(--accent-2), var(--accent)); }
+  #reset-submit:disabled { opacity: .55; cursor: default; }
+  .reset-msg { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 14px; line-height: 1.5; display: none; }
+  .reset-msg.err { display: block; color: var(--text); background: rgba(242,86,122,.10); border: 1px solid rgba(242,86,122,.4); }
+  .reset-msg.ok { display: block; color: var(--text); background: rgba(52,211,153,.12); border: 1px solid rgba(52,211,153,.4); }
+  .reset-back { display: inline-block; margin-top: 14px; color: var(--accent); font-weight: 700; font-size: 14px; text-decoration: none; }
+
+  @media (max-width: 560px) {
+    header.top { position: static; }
+    html { scroll-padding-top: 12px; }
+    .card { padding: 18px 16px; border-radius: 16px; }
+    .legal h2 { font-size: 21px; }
+    .brand h1 { font-size: 15.5px; }
+    .lang-toggle { width: 100%; }
+    .lang-toggle button { flex: 1; text-align: center; padding: 8px 4px; font-size: 12.5px; }
+    .brand { flex-basis: 100%; }
+    /* Tableau en cartes sur mobile */
+    table { min-width: 0; }
+    thead { display: none; }
+    tr { display: block; padding: 10px 14px; border-bottom: 1px solid var(--border-soft); }
+    tr:last-child { border-bottom: 0; }
+    td { display: block; border: 0; padding: 4px 0; white-space: normal !important; }
+    td::before { content: attr(data-label); display: block; font-size: 11.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent-2); }
+    .legal[dir="rtl"] td::before { letter-spacing: 0; text-transform: none; font-size: 12.5px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print { body { background: #fff; color: #000; } header.top { position: static; } .card { box-shadow: none; border-color: #ccc; background: #fff; } .legal p, .legal ul { color: #111; } .lang-toggle, nav.quick { display: none !important; } }
+</style>
+<script>document.documentElement.className += " no-js";</script>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <img src="logo-kura.png" alt="KURA" width="44" height="44" onerror="this.style.display='none'" />
+      <h1>
+        <span class="t" data-l="fr">KURA — Suivi nutritionnel bienveillant<small>Politique de confidentialité et Conditions d'utilisation</small></span>
+        <span class="t" data-l="en">KURA — Gentle nutrition tracking<small>Privacy Policy and Terms of Service</small></span>
+        <span class="t" data-l="es">KURA — Seguimiento nutricional amable<small>Política de privacidad y Condiciones de uso</small></span>
+        <span class="t" data-l="ar" dir="rtl" lang="ar">KURA — تتبّع تغذية لطيف<small>سياسة الخصوصية وشروط الاستخدام</small></span>
+      </h1>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Langue / Language / Idioma / اللغة">
+      <button type="button" data-set-lang="fr" aria-pressed="true">🇫🇷 Français</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">🇬🇧 English</button>
+      <button type="button" data-set-lang="es" aria-pressed="false">🇪🇸 Español</button>
+      <button type="button" data-set-lang="ar" aria-pressed="false" lang="ar">🇸🇦 العربية</button>
+    </div>
+  </div>
+  <nav class="quick" data-l="fr" aria-label="Sections">
+    <a href="#privacy-fr">Politique de confidentialité</a>
+    <a href="#terms-fr">Conditions d'utilisation</a>
+  </nav>
+  <nav class="quick" data-l="en" aria-label="Sections">
+    <a href="#privacy-en">Privacy Policy</a>
+    <a href="#terms-en">Terms of Service</a>
+  </nav>
+  <nav class="quick" data-l="es" aria-label="Secciones">
+    <a href="#privacy-es">Política de privacidad</a>
+    <a href="#terms-es">Condiciones de uso</a>
+  </nav>
+  <nav class="quick" data-l="ar" dir="rtl" lang="ar" aria-label="الأقسام">
+    <a href="#privacy-ar">سياسة الخصوصية</a>
+    <a href="#terms-ar">شروط الاستخدام</a>
+  </nav>
+</header>
+
+<div class="wrap">
+<section class="card" id="reset-card" aria-live="polite">
+  <h2 id="r-title"></h2>
+  <p id="r-intro"></p>
+  <form id="reset-form" novalidate>
+    <label for="pw1" id="r-l1"></label>
+    <div class="pw-wrap"><input id="pw1" type="password" autocomplete="new-password" /><button type="button" data-toggle-pw id="r-show"></button></div>
+    <label for="pw2" id="r-l2"></label>
+    <div class="pw-wrap"><input id="pw2" type="password" autocomplete="new-password" /></div>
+    <button type="submit" id="reset-submit"></button>
+  </form>
+  <div id="r-msg" class="reset-msg" role="alert"></div>
+</section>
+<main>
+<section class="card intro" data-l="fr">
+<p>KURA est une application mobile de suivi des calories et des repas, éditée par Mohamed. Pour toute question, écris-nous à : fatnassim490@gmail.com.</p>
+<p>Dernière mise à jour : 21 novembre 2026.</p>
+</section>
+<section class="card legal" id="privacy-fr" data-l="fr">
+<h2>1. Politique de confidentialité</h2>
+<p>Ta vie privée compte. Cette page explique quelles données KURA utilise, pourquoi, avec quels services, et comment tu gardes le contrôle. Nous ne vendons jamais tes données.</p>
+<h3>1.1 Données que nous traitons</h3>
+<ul><li><strong>Compte</strong> : adresse e-mail et mot de passe (le mot de passe est géré de façon sécurisée par notre prestataire d'authentification ; nous ne le voyons jamais en clair).</li><li><strong>Profil</strong> : prénom, sexe, âge, taille, poids actuel et poids de départ, poids cible, objectif, rythme, fréquence d'entraînement, allergies et préférences alimentaires.</li><li><strong>Journal</strong> : repas enregistrés (nom, calories, macronutriments, quantités, date, photo du repas si tu en ajoutes une), eau consommée, historique de poids, objectifs.</li><li><strong>Photos de repas</strong> : uniquement lorsque tu utilises le scan photo, pour analyser le contenu de l'assiette.</li><li><strong>Pas quotidiens</strong> : uniquement si tu actives la connexion à Apple Santé ou Health Connect.</li><li><strong>Achats</strong> : identifiant d'abonné et statut de ton abonnement KURA Pro (nous ne recevons jamais ton numéro de carte).</li><li><strong>Publicité</strong> : identifiants publicitaires de l'appareil et données techniques liées à l'affichage de publicités récompensées (utilisateurs gratuits).</li><li><strong>Données techniques</strong> : type d'appareil, version du système, journaux d'erreurs nécessaires au bon fonctionnement.</li></ul>
+<h3>1.2 Pourquoi nous les utilisons</h3>
+<ul><li>Fournir l'application : calculer tes objectifs, afficher ton journal, tes statistiques et ton historique.</li><li>Synchroniser et sauvegarder tes données dans ton compte pour les retrouver sur un autre appareil.</li><li>Analyser tes photos de repas et reconnaître les produits scannés.</li><li>Gérer l'abonnement KURA Pro et afficher des publicités aux utilisateurs gratuits.</li><li>Sécuriser le service (limitation d'abus) et corriger les bugs.</li></ul>
+<p>Base légale (RGPD) : exécution du contrat (fournir l'application), consentement (photos, santé, publicité personnalisée lorsque requis) et intérêt légitime (sécurité).</p>
+<h3>1.3 Services tiers utilisés par KURA</h3>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Rôle</th><th>Données concernées</th></tr></thead><tbody><tr><td data-label="Service">Supabase</td><td data-label="Rôle">Compte, base de données, stockage et fonctions serveur</td><td data-label="Données concernées">E-mail, profil, repas, poids, photos de repas envoyées pour analyse</td></tr><tr><td data-label="Service">Google Gemini (IA)</td><td data-label="Rôle">Analyse des photos de repas et des étiquettes nutritionnelles</td><td data-label="Données concernées">Image envoyée via nos serveurs, sans ton nom ni ton e-mail</td></tr><tr><td data-label="Service">Apple HealthKit / Google Health Connect</td><td data-label="Rôle">Lecture facultative de tes pas</td><td data-label="Données concernées">Nombre de pas du jour (lecture seule, sur ton appareil)</td></tr><tr><td data-label="Service">Google AdMob</td><td data-label="Rôle">Publicités récompensées pour les utilisateurs gratuits</td><td data-label="Données concernées">Identifiant publicitaire, données techniques de l'appareil</td></tr><tr><td data-label="Service">RevenueCat</td><td data-label="Rôle">Gestion des abonnements KURA Pro</td><td data-label="Données concernées">Identifiant d'abonné, statut et historique d'achat</td></tr><tr><td data-label="Service">Open Food Facts</td><td data-label="Rôle">Informations nutritionnelles des codes-barres</td><td data-label="Données concernées">Numéro de code-barres scanné</td></tr><tr><td data-label="Service">Unsplash</td><td data-label="Rôle">Photos d'illustration des recettes</td><td data-label="Données concernées">Aucune donnée personnelle</td></tr></tbody></table></div>
+<p>Chacun de ces services applique sa propre politique de confidentialité.</p>
+<h3>1.4 Détails importants</h3>
+<ul><li><strong>Analyse photo par IA</strong> : la photo est envoyée à nos serveurs puis à Google Gemini uniquement pour estimer le repas. Elle n'est pas utilisée pour faire de la publicité. L'analyse est une estimation indicative.</li><li><strong>Apple Santé et Health Connect</strong> : la connexion est facultative et en lecture seule. KURA lit uniquement tes pas pour les afficher. Ces données ne sont ni vendues, ni utilisées pour la publicité ou le marketing, ni partagées avec des courtiers en données. Tu peux retirer l'accès à tout moment dans les réglages de ton téléphone.</li><li><strong>Publicités</strong> : les utilisateurs gratuits peuvent regarder une courte publicité récompensée pour débloquer un résultat de scan. KURA Pro supprime les publicités. Tu peux gérer l'identifiant publicitaire dans les réglages de ton appareil (limiter le suivi publicitaire, ou refuser le suivi sur iOS).</li><li><strong>Rappels</strong> : les notifications de rappel sont locales, programmées sur ton appareil, et optionnelles. Tu choisis les créneaux et tu peux les désactiver à tout moment.</li><li><strong>Hors connexion</strong> : certaines données restent stockées sur ton appareil. Les fonctions de scan nécessitent une connexion internet.</li></ul>
+<h3>1.5 Durée de conservation</h3>
+<p>Nous conservons tes données tant que ton compte existe. Si tu supprimes ton compte, tes données de compte, de profil, de journal, de poids et tes photos sont supprimées de nos serveurs. Certaines informations peuvent être conservées plus longtemps si la loi l'exige (par exemple les justificatifs d'achat gérés par Apple, Google et RevenueCat).</p>
+<h3>1.6 Suppression de ton compte et de tes données</h3>
+<p>Tu peux supprimer ton compte et toutes tes données directement dans l'application : <strong>Profil → Supprimer mon compte</strong>. La suppression est définitive. Si tu ne peux pas accéder à l'application, écris à fatnassim490@gmail.com depuis l'adresse de ton compte et nous supprimerons ton compte.</p>
+<p>Si tu as un abonnement KURA Pro, supprimer ton compte ne l'annule pas : annule-le dans les réglages de l'App Store ou de Google Play.</p>
+<h3>1.7 Tes droits</h3>
+<p>Selon ton pays (RGPD dans l'Union européenne, autres lois locales), tu peux demander l'accès, la rectification, la suppression, la limitation, la portabilité de tes données, et t'opposer à certains traitements. Tu peux retirer ton consentement à tout moment. Contact : fatnassim490@gmail.com. Tu peux aussi saisir l'autorité de protection des données de ton pays (en France : la CNIL).</p>
+<h3>1.8 Transferts internationaux</h3>
+<p>Nos prestataires peuvent traiter des données en dehors de ton pays, notamment aux États-Unis. Dans ce cas, des garanties appropriées (clauses contractuelles types ou mécanismes équivalents) sont appliquées.</p>
+<h3>1.9 Sécurité</h3>
+<p>Les échanges sont chiffrés (HTTPS). Chaque utilisateur n'accède qu'à ses propres données, et les fonctions sensibles sont protégées par authentification et limites d'usage. Aucun système n'est infaillible, mais nous prenons la sécurité au sérieux.</p>
+<h3>1.10 Âge minimum</h3>
+<p>KURA s'adresse aux personnes de 13 ans et plus (ou à l'âge minimum de consentement numérique de ton pays s'il est plus élevé, par exemple 15 ans en France). Nous ne collectons pas sciemment de données d'enfants plus jeunes. Si tu penses qu'un enfant nous a transmis des données, contacte-nous pour les supprimer.</p>
+<h3>1.11 Modifications</h3>
+<p>Nous pouvons mettre à jour cette politique. En cas de changement important, nous t'en informerons dans l'application. La date de dernière mise à jour figure en haut de cette page.</p>
+</section>
+<section class="card legal" id="terms-fr" data-l="fr">
+<h2>2. Conditions d'utilisation</h2>
+<p>En utilisant KURA, tu acceptes les présentes conditions. Si tu ne les acceptes pas, n'utilise pas l'application.</p>
+<h3>2.1 Le service</h3>
+<p>KURA est un outil de suivi nutritionnel général : journal de repas, estimation des calories et des macronutriments, statistiques, idées de recettes et rappels. Certaines fonctions sont gratuites, d'autres sont réservées à l'abonnement KURA Pro.</p>
+<h3>2.2 Avertissement médical</h3>
+<p>KURA ne fournit pas de conseil médical, de diagnostic ni de traitement. Les objectifs, calories, macronutriments et analyses de photos sont des <strong>estimations indicatives</strong>, qui peuvent comporter des erreurs. KURA ne remplace pas l'avis d'un médecin, d'un diététicien ou d'un autre professionnel de santé. Consulte un professionnel avant de modifier ton alimentation ou ton activité physique, surtout si tu es enceinte, si tu as une maladie, un trouble du comportement alimentaire, des allergies ou si tu suis un traitement. Ne retarde jamais une consultation à cause de ce que tu lis dans l'application. En cas d'urgence, contacte les services d'urgence.</p>
+<h3>2.3 Ton compte</h3>
+<p>Tu es responsable de l'exactitude des informations que tu fournis et de la confidentialité de ton mot de passe. Tu dois avoir au moins 13 ans (ou l'âge minimum requis dans ton pays). Tu peux supprimer ton compte à tout moment dans <strong>Profil → Supprimer mon compte</strong>.</p>
+<h3>2.4 Utilisation acceptable</h3>
+<p>Tu t'engages à ne pas : détourner l'application ou ses services (par exemple contourner les publicités récompensées ou l'abonnement), tenter d'accéder aux données d'autres utilisateurs, envoyer des contenus illégaux ou sans rapport avec la nourriture, ou surcharger nos serveurs par des requêtes automatisées.</p>
+<h3>2.5 Abonnement KURA Pro (auto-renouvelable)</h3>
+<ul><li><strong>Offres</strong> : KURA Pro est proposé en abonnement mensuel ou annuel. Les prix affichés dans l'application avant l'achat font foi, et peuvent varier selon ton pays et les taxes.</li><li><strong>Paiement</strong> : le paiement est débité sur ton compte Apple (App Store) ou Google Play lors de la confirmation de l'achat.</li><li><strong>Renouvellement automatique</strong> : l'abonnement se renouvelle automatiquement pour une période identique, au même prix, sauf si tu l'annules au moins 24 heures avant la fin de la période en cours. Le compte est débité dans les 24 heures précédant la fin de la période.</li><li><strong>Gestion et annulation</strong> : tu gères ou annules ton abonnement dans les réglages de ton compte Apple (Réglages → ton nom → Abonnements) ou dans Google Play (Paiements et abonnements → Abonnements). La désinstallation de l'application ou la suppression de ton compte KURA n'annule pas l'abonnement.</li><li><strong>Remboursements</strong> : ils sont traités par Apple ou Google selon leurs règles. Nous ne pouvons pas rembourser directement un achat fait via un store.</li><li><strong>Période d'essai</strong> : si une période d'essai gratuite est proposée, elle est indiquée avant l'achat, et l'abonnement payant démarre à la fin de l'essai sauf annulation avant.</li><li><strong>Droit de rétractation (UE)</strong> : pour un contenu numérique fourni immédiatement, tu reconnais que l'exécution commence dès l'achat, dans les limites prévues par la loi et par les règles du store.</li></ul>
+<h3>2.6 Publicités</h3>
+<p>Les utilisateurs gratuits peuvent voir des publicités récompensées pour débloquer les résultats de scan. Les publicités sont fournies par Google AdMob. Nous ne contrôlons pas le contenu des annonces des annonceurs.</p>
+<h3>2.7 Propriété intellectuelle</h3>
+<p>KURA, son nom, son logo, son code et ses contenus sont protégés. Nous te donnons un droit personnel, non exclusif et révocable d'utiliser l'application. Tes données restent les tiennes.</p>
+<h3>2.8 Disponibilité et limitation de responsabilité</h3>
+<p>KURA est fourni « tel quel », sans garantie d'exactitude ni de disponibilité continue. Dans les limites autorisées par la loi, nous ne sommes pas responsables des dommages indirects, ni des décisions que tu prends en te basant sur les estimations de l'application. Rien dans ces conditions ne limite les droits que la loi t'accorde en tant que consommateur.</p>
+<h3>2.9 Fin du service</h3>
+<p>Nous pouvons suspendre ou supprimer un compte en cas de non-respect de ces conditions. Tu peux arrêter d'utiliser KURA à tout moment.</p>
+<h3>2.10 Droit applicable et modifications</h3>
+<p>Ces conditions sont régies par les lois applicables dans ton pays de résidence, y compris les règles de protection des consommateurs, auxquelles rien dans ces conditions ne déroge. Nous pouvons modifier ces conditions ; l'utilisation continue de l'application après une mise à jour vaut acceptation.</p>
+<h3>2.11 Contact et support</h3>
+<p>Questions, support ou demande liée à tes données : fatnassim490@gmail.com.</p>
+</section>
+
+<section class="card intro" data-l="en">
+<p>KURA is a mobile app for tracking calories and meals, published by Mohamed. For any question, contact us at: fatnassim490@gmail.com.</p>
+<p>Last updated: November 21, 2026.</p>
+</section>
+<section class="card legal" id="privacy-en" data-l="en">
+<h2>1. Privacy Policy</h2>
+<p>Your privacy matters. This page explains what data KURA uses, why, with which services, and how you stay in control. We never sell your data.</p>
+<h3>1.1 Data we process</h3>
+<ul><li><strong>Account</strong>: email address and password (the password is handled securely by our authentication provider; we never see it in clear text).</li><li><strong>Profile</strong>: first name, sex, age, height, current and starting weight, target weight, goal, pace, training frequency, allergies and dietary preferences.</li><li><strong>Log</strong>: logged meals (name, calories, macronutrients, quantities, date, meal photo if you add one), water intake, weight history, goals.</li><li><strong>Meal photos</strong>: only when you use photo scan, to analyze what is on your plate.</li><li><strong>Daily steps</strong>: only if you enable the connection to Apple Health or Health Connect.</li><li><strong>Purchases</strong>: subscriber ID and the status of your KURA Pro subscription (we never receive your card number).</li><li><strong>Advertising</strong>: device advertising identifiers and technical data related to rewarded ads (free users).</li><li><strong>Technical data</strong>: device type, OS version, error logs needed for the app to work properly.</li></ul>
+<h3>1.2 Why we use it</h3>
+<ul><li>To provide the app: compute your goals and show your log, stats and history.</li><li>To sync and back up your data in your account so you can find it on another device.</li><li>To analyze your meal photos and recognize scanned products.</li><li>To manage the KURA Pro subscription and show ads to free users.</li><li>To keep the service secure (abuse limits) and fix bugs.</li></ul>
+<p>Legal basis (GDPR): performance of the contract (providing the app), consent (photos, health, personalized ads where required) and legitimate interest (security).</p>
+<h3>1.3 Third-party services used by KURA</h3>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr></thead><tbody><tr><td data-label="Service">Supabase</td><td data-label="Purpose">Account, database, storage and server functions</td><td data-label="Data involved">Email, profile, meals, weight, meal photos sent for analysis</td></tr><tr><td data-label="Service">Google Gemini (AI)</td><td data-label="Purpose">Analysis of meal photos and nutrition labels</td><td data-label="Data involved">Image sent through our servers, without your name or email</td></tr><tr><td data-label="Service">Apple HealthKit / Google Health Connect</td><td data-label="Purpose">Optional reading of your steps</td><td data-label="Data involved">Today's step count (read-only, on your device)</td></tr><tr><td data-label="Service">Google AdMob</td><td data-label="Purpose">Rewarded ads for free users</td><td data-label="Data involved">Advertising ID, device technical data</td></tr><tr><td data-label="Service">RevenueCat</td><td data-label="Purpose">Management of KURA Pro subscriptions</td><td data-label="Data involved">Subscriber ID, purchase status and history</td></tr><tr><td data-label="Service">Open Food Facts</td><td data-label="Purpose">Nutrition data for barcodes</td><td data-label="Data involved">Scanned barcode number</td></tr><tr><td data-label="Service">Unsplash</td><td data-label="Purpose">Illustration photos for recipes</td><td data-label="Data involved">No personal data</td></tr></tbody></table></div>
+<p>Each of these services applies its own privacy policy.</p>
+<h3>1.4 Important details</h3>
+<ul><li><strong>AI photo analysis</strong>: the photo is sent to our servers and then to Google Gemini only to estimate the meal. It is not used for advertising. The analysis is an indicative estimate.</li><li><strong>Apple Health and Health Connect</strong>: the connection is optional and read-only. KURA only reads your steps to display them. This data is not sold, not used for advertising or marketing, and not shared with data brokers. You can remove access at any time in your phone settings.</li><li><strong>Ads</strong>: free users can watch a short rewarded ad to unlock a scan result. KURA Pro removes ads. You can manage the advertising identifier in your device settings (limit ad tracking, or deny tracking on iOS).</li><li><strong>Reminders</strong>: reminder notifications are local, scheduled on your device, and optional. You choose the time slots and can turn them off at any time.</li><li><strong>Offline</strong>: some data stays stored on your device. Scan features require an internet connection.</li></ul>
+<h3>1.5 Retention</h3>
+<p>We keep your data as long as your account exists. If you delete your account, your account, profile, log and weight data and your photos are deleted from our servers. Some information may be kept longer where the law requires it (for example purchase records handled by Apple, Google and RevenueCat).</p>
+<h3>1.6 Deleting your account and data</h3>
+<p>You can delete your account and all your data directly in the app: <strong>Profile → Delete my account</strong>. Deletion is permanent. If you cannot access the app, email fatnassim490@gmail.com from your account address and we will delete your account.</p>
+<p>If you have a KURA Pro subscription, deleting your account does not cancel it: cancel it in App Store or Google Play settings.</p>
+<h3>1.7 Your rights</h3>
+<p>Depending on your country (GDPR in the European Union, other local laws), you may request access, correction, deletion, restriction or portability of your data, and object to certain processing. You may withdraw consent at any time. Contact: fatnassim490@gmail.com. You may also contact your country's data protection authority.</p>
+<h3>1.8 International transfers</h3>
+<p>Our providers may process data outside your country, including in the United States. In that case, appropriate safeguards (standard contractual clauses or equivalent mechanisms) apply.</p>
+<h3>1.9 Security</h3>
+<p>Communications are encrypted (HTTPS). Each user can only access their own data, and sensitive functions are protected by authentication and usage limits. No system is perfect, but we take security seriously.</p>
+<h3>1.10 Minimum age</h3>
+<p>KURA is intended for people aged 13 and over (or the minimum digital consent age in your country if higher, for example 15 in France). We do not knowingly collect data from younger children. If you believe a child has sent us data, contact us so we can delete it.</p>
+<h3>1.11 Changes</h3>
+<p>We may update this policy. For significant changes, we will notify you in the app. The last update date is shown at the top of this page.</p>
+</section>
+<section class="card legal" id="terms-en" data-l="en">
+<h2>2. Terms of Service</h2>
+<p>By using KURA, you agree to these terms. If you do not agree, do not use the app.</p>
+<h3>2.1 The service</h3>
+<p>KURA is a general nutrition tracking tool: meal log, calorie and macronutrient estimates, statistics, recipe ideas and reminders. Some features are free, others require a KURA Pro subscription.</p>
+<h3>2.2 Medical disclaimer</h3>
+<p>KURA does not provide medical advice, diagnosis or treatment. Goals, calories, macronutrients and photo analyses are <strong>indicative estimates</strong> and may contain errors. KURA is not a substitute for the advice of a doctor, dietitian or other healthcare professional. Consult a professional before changing your diet or physical activity, especially if you are pregnant, have a medical condition, an eating disorder, allergies, or are following a treatment. Never delay seeking care because of something you read in the app. In an emergency, contact emergency services.</p>
+<h3>2.3 Your account</h3>
+<p>You are responsible for the accuracy of the information you provide and for keeping your password confidential. You must be at least 13 years old (or the minimum age required in your country). You can delete your account at any time in <strong>Profile → Delete my account</strong>.</p>
+<h3>2.4 Acceptable use</h3>
+<p>You agree not to: misuse the app or its services (for example circumvent rewarded ads or the subscription), try to access other users' data, submit illegal or unrelated content, or overload our servers with automated requests.</p>
+<h3>2.5 KURA Pro subscription (auto-renewing)</h3>
+<ul><li><strong>Plans</strong>: KURA Pro is offered as a monthly or yearly subscription. The prices shown in the app before purchase apply, and may vary by country and taxes.</li><li><strong>Payment</strong>: payment is charged to your Apple ID (App Store) or Google Play account when you confirm the purchase.</li><li><strong>Automatic renewal</strong>: the subscription renews automatically for the same period at the same price unless you cancel at least 24 hours before the end of the current period. Your account is charged within 24 hours before the end of the period.</li><li><strong>Managing and cancelling</strong>: manage or cancel your subscription in your Apple account settings (Settings → your name → Subscriptions) or in Google Play (Payments &amp; subscriptions → Subscriptions). Uninstalling the app or deleting your KURA account does not cancel the subscription.</li><li><strong>Refunds</strong>: handled by Apple or Google under their rules. We cannot directly refund a purchase made through a store.</li><li><strong>Free trial</strong>: if a free trial is offered, it is shown before purchase, and the paid subscription starts at the end of the trial unless you cancel before.</li><li><strong>Withdrawal right (EU)</strong>: for digital content supplied immediately, you acknowledge that performance begins at purchase, within the limits set by law and store rules.</li></ul>
+<h3>2.6 Advertising</h3>
+<p>Free users may see rewarded ads to unlock scan results. Ads are provided by Google AdMob. We do not control the content of advertisers' ads.</p>
+<h3>2.7 Intellectual property</h3>
+<p>KURA, its name, logo, code and content are protected. We grant you a personal, non-exclusive, revocable right to use the app. Your data remains yours.</p>
+<h3>2.8 Availability and limitation of liability</h3>
+<p>KURA is provided "as is", without guarantee of accuracy or uninterrupted availability. To the extent permitted by law, we are not liable for indirect damages or for decisions you make based on the app's estimates. Nothing in these terms limits the rights the law gives you as a consumer.</p>
+<h3>2.9 Termination</h3>
+<p>We may suspend or delete an account that breaks these terms. You may stop using KURA at any time.</p>
+<h3>2.10 Governing law and changes</h3>
+<p>These terms are governed by the laws applicable in your country of residence, including consumer protection rules, which nothing in these terms overrides. We may change these terms; continued use of the app after an update means acceptance.</p>
+<h3>2.11 Contact and support</h3>
+<p>Questions, support or data-related requests: fatnassim490@gmail.com.</p>
+</section>
+
+<section class="card intro" data-l="es">
+<p>KURA es una aplicación móvil de seguimiento de calorías y comidas, publicada por Mohamed. Para cualquier pregunta, escríbenos a: fatnassim490@gmail.com.</p>
+<p>Última actualización: 21 de noviembre de 2026.</p>
+</section>
+<section class="card legal" id="privacy-es" data-l="es">
+<h2>1. Política de privacidad</h2>
+<p>Tu privacidad importa. Esta página explica qué datos utiliza KURA, por qué, con qué servicios y cómo mantienes el control. Nunca vendemos tus datos.</p>
+<h3>1.1 Datos que tratamos</h3>
+<ul><li><strong>Cuenta</strong>: dirección de correo electrónico y contraseña (la contraseña la gestiona de forma segura nuestro proveedor de autenticación; nunca la vemos en texto claro).</li><li><strong>Perfil</strong>: nombre, sexo, edad, estatura, peso actual y peso inicial, peso objetivo, meta, ritmo, frecuencia de entrenamiento, alergias y preferencias alimentarias.</li><li><strong>Diario</strong>: comidas registradas (nombre, calorías, macronutrientes, cantidades, fecha, foto de la comida si añades una), agua consumida, historial de peso, objetivos.</li><li><strong>Fotos de comidas</strong>: solo cuando usas el escaneo con foto, para analizar el contenido del plato.</li><li><strong>Pasos diarios</strong>: solo si activas la conexión con Apple Salud o Health Connect.</li><li><strong>Compras</strong>: identificador de suscriptor y estado de tu suscripción a KURA Pro (nunca recibimos el número de tu tarjeta).</li><li><strong>Publicidad</strong>: identificadores publicitarios del dispositivo y datos técnicos relacionados con la visualización de anuncios con recompensa (usuarios gratuitos).</li><li><strong>Datos técnicos</strong>: tipo de dispositivo, versión del sistema y registros de errores necesarios para el buen funcionamiento.</li></ul>
+<h3>1.2 Para qué los usamos</h3>
+<ul><li>Ofrecer la aplicación: calcular tus objetivos y mostrar tu diario, tus estadísticas y tu historial.</li><li>Sincronizar y guardar tus datos en tu cuenta para que los recuperes en otro dispositivo.</li><li>Analizar tus fotos de comidas y reconocer los productos escaneados.</li><li>Gestionar la suscripción KURA Pro y mostrar anuncios a los usuarios gratuitos.</li><li>Proteger el servicio (limitación de abusos) y corregir errores.</li></ul>
+<p>Base legal (RGPD): ejecución del contrato (ofrecer la aplicación), consentimiento (fotos, salud, publicidad personalizada cuando sea necesario) e interés legítimo (seguridad).</p>
+<h3>1.3 Servicios de terceros utilizados por KURA</h3>
+<div class="table-wrap"><table><thead><tr><th>Servicio</th><th>Función</th><th>Datos implicados</th></tr></thead><tbody><tr><td data-label="Servicio">Supabase</td><td data-label="Función">Cuenta, base de datos, almacenamiento y funciones de servidor</td><td data-label="Datos implicados">Correo electrónico, perfil, comidas, peso, fotos de comidas enviadas para su análisis</td></tr><tr><td data-label="Servicio">Google Gemini (IA)</td><td data-label="Función">Análisis de fotos de comidas y de etiquetas nutricionales</td><td data-label="Datos implicados">Imagen enviada a través de nuestros servidores, sin tu nombre ni tu correo electrónico</td></tr><tr><td data-label="Servicio">Apple HealthKit / Google Health Connect</td><td data-label="Función">Lectura opcional de tus pasos</td><td data-label="Datos implicados">Número de pasos del día (solo lectura, en tu dispositivo)</td></tr><tr><td data-label="Servicio">Google AdMob</td><td data-label="Función">Anuncios con recompensa para los usuarios gratuitos</td><td data-label="Datos implicados">Identificador publicitario, datos técnicos del dispositivo</td></tr><tr><td data-label="Servicio">RevenueCat</td><td data-label="Función">Gestión de las suscripciones KURA Pro</td><td data-label="Datos implicados">Identificador de suscriptor, estado e historial de compras</td></tr><tr><td data-label="Servicio">Open Food Facts</td><td data-label="Función">Información nutricional de los códigos de barras</td><td data-label="Datos implicados">Número del código de barras escaneado</td></tr><tr><td data-label="Servicio">Unsplash</td><td data-label="Función">Fotos de ilustración de las recetas</td><td data-label="Datos implicados">Ningún dato personal</td></tr></tbody></table></div>
+<p>Cada uno de estos servicios aplica su propia política de privacidad.</p>
+<h3>1.4 Detalles importantes</h3>
+<ul><li><strong>Análisis de fotos con IA</strong>: la foto se envía a nuestros servidores y después a Google Gemini únicamente para estimar la comida. No se utiliza con fines publicitarios. El análisis es una estimación orientativa.</li><li><strong>Apple Salud y Health Connect</strong>: la conexión es opcional y de solo lectura. KURA solo lee tus pasos para mostrarlos. Estos datos no se venden, no se usan para publicidad ni marketing y no se comparten con intermediarios de datos. Puedes retirar el acceso en cualquier momento en los ajustes de tu teléfono.</li><li><strong>Anuncios</strong>: los usuarios gratuitos pueden ver un anuncio corto con recompensa para desbloquear un resultado de escaneo. KURA Pro elimina los anuncios. Puedes gestionar el identificador publicitario en los ajustes de tu dispositivo (limitar el seguimiento publicitario o rechazar el seguimiento en iOS).</li><li><strong>Recordatorios</strong>: las notificaciones de recordatorio son locales, se programan en tu dispositivo y son opcionales. Tú eliges los horarios y puedes desactivarlas en cualquier momento.</li><li><strong>Sin conexión</strong>: algunos datos permanecen almacenados en tu dispositivo. Las funciones de escaneo requieren conexión a internet.</li></ul>
+<h3>1.5 Plazo de conservación</h3>
+<p>Conservamos tus datos mientras exista tu cuenta. Si eliminas tu cuenta, tus datos de cuenta, perfil, diario y peso, así como tus fotos, se eliminan de nuestros servidores. Cierta información puede conservarse durante más tiempo si la ley lo exige (por ejemplo, los justificantes de compra gestionados por Apple, Google y RevenueCat).</p>
+<h3>1.6 Eliminar tu cuenta y tus datos</h3>
+<p>Puedes eliminar tu cuenta y todos tus datos directamente en la aplicación: <strong>Perfil → Eliminar mi cuenta</strong>. La eliminación es definitiva. Si no puedes acceder a la aplicación, escribe a fatnassim490@gmail.com desde la dirección de tu cuenta y eliminaremos tu cuenta.</p>
+<p>Si tienes una suscripción a KURA Pro, eliminar tu cuenta no la cancela: cancélala en los ajustes de la App Store o de Google Play.</p>
+<h3>1.7 Tus derechos</h3>
+<p>Según tu país (RGPD en la Unión Europea, otras leyes locales), puedes solicitar el acceso, la rectificación, la supresión, la limitación y la portabilidad de tus datos, y oponerte a ciertos tratamientos. Puedes retirar tu consentimiento en cualquier momento. Contacto: fatnassim490@gmail.com. También puedes presentar una reclamación ante la autoridad de protección de datos de tu país (en España: la AEPD).</p>
+<h3>1.8 Transferencias internacionales</h3>
+<p>Nuestros proveedores pueden tratar datos fuera de tu país, en particular en Estados Unidos. En ese caso se aplican garantías adecuadas (cláusulas contractuales tipo o mecanismos equivalentes).</p>
+<h3>1.9 Seguridad</h3>
+<p>Las comunicaciones están cifradas (HTTPS). Cada usuario solo accede a sus propios datos, y las funciones sensibles están protegidas mediante autenticación y límites de uso. Ningún sistema es infalible, pero nos tomamos la seguridad en serio.</p>
+<h3>1.10 Edad mínima</h3>
+<p>KURA está dirigida a personas de 13 años o más (o a la edad mínima de consentimiento digital de tu país si es superior, por ejemplo 14 años en España). No recopilamos conscientemente datos de niños más pequeños. Si crees que un niño nos ha enviado datos, contáctanos para que los eliminemos.</p>
+<h3>1.11 Cambios</h3>
+<p>Podemos actualizar esta política. En caso de cambios importantes, te lo comunicaremos en la aplicación. La fecha de la última actualización figura en la parte superior de esta página.</p>
+</section>
+<section class="card legal" id="terms-es" data-l="es">
+<h2>2. Condiciones de uso</h2>
+<p>Al usar KURA, aceptas estas condiciones. Si no las aceptas, no uses la aplicación.</p>
+<h3>2.1 El servicio</h3>
+<p>KURA es una herramienta general de seguimiento nutricional: diario de comidas, estimación de calorías y macronutrientes, estadísticas, ideas de recetas y recordatorios. Algunas funciones son gratuitas y otras están reservadas a la suscripción KURA Pro.</p>
+<h3>2.2 Aviso médico</h3>
+<p>KURA no ofrece consejo médico, diagnóstico ni tratamiento. Los objetivos, las calorías, los macronutrientes y los análisis de fotos son <strong>estimaciones orientativas</strong> que pueden contener errores. KURA no sustituye la opinión de un médico, un dietista-nutricionista u otro profesional sanitario. Consulta a un profesional antes de modificar tu alimentación o tu actividad física, sobre todo si estás embarazada, tienes alguna enfermedad, un trastorno de la conducta alimentaria o alergias, o sigues un tratamiento. Nunca retrases una consulta por lo que leas en la aplicación. En caso de urgencia, contacta con los servicios de emergencia.</p>
+<h3>2.3 Tu cuenta</h3>
+<p>Eres responsable de la exactitud de la información que facilitas y de la confidencialidad de tu contraseña. Debes tener al menos 13 años (o la edad mínima exigida en tu país). Puedes eliminar tu cuenta en cualquier momento en <strong>Perfil → Eliminar mi cuenta</strong>.</p>
+<h3>2.4 Uso aceptable</h3>
+<p>Te comprometes a no: hacer un uso indebido de la aplicación o de sus servicios (por ejemplo, eludir los anuncios con recompensa o la suscripción), intentar acceder a los datos de otros usuarios, enviar contenidos ilegales o ajenos a la alimentación, ni sobrecargar nuestros servidores con solicitudes automatizadas.</p>
+<h3>2.5 Suscripción KURA Pro (renovación automática)</h3>
+<ul><li><strong>Planes</strong>: KURA Pro se ofrece con suscripción mensual o anual. Prevalecen los precios mostrados en la aplicación antes de la compra, que pueden variar según tu país y los impuestos.</li><li><strong>Pago</strong>: el pago se carga en tu cuenta de Apple (App Store) o de Google Play al confirmar la compra.</li><li><strong>Renovación automática</strong>: la suscripción se renueva automáticamente por un período idéntico y al mismo precio, salvo que la canceles al menos 24 horas antes de que termine el período en curso. El cargo se realiza en las 24 horas previas al final del período.</li><li><strong>Gestión y cancelación</strong>: puedes gestionar o cancelar tu suscripción en los ajustes de tu cuenta de Apple (Ajustes → tu nombre → Suscripciones) o en Google Play (Pagos y suscripciones → Suscripciones). Desinstalar la aplicación o eliminar tu cuenta KURA no cancela la suscripción.</li><li><strong>Reembolsos</strong>: los gestionan Apple o Google según sus normas. No podemos reembolsar directamente una compra realizada a través de una tienda de aplicaciones.</li><li><strong>Período de prueba</strong>: si se ofrece un período de prueba gratuito, se indica antes de la compra, y la suscripción de pago comienza al final de la prueba salvo que canceles antes.</li><li><strong>Derecho de desistimiento (UE)</strong>: en el caso de contenido digital suministrado de inmediato, reconoces que la ejecución comienza en el momento de la compra, dentro de los límites previstos por la ley y por las normas de la tienda.</li></ul>
+<h3>2.6 Publicidad</h3>
+<p>Los usuarios gratuitos pueden ver anuncios con recompensa para desbloquear los resultados de escaneo. Los anuncios los proporciona Google AdMob. No controlamos el contenido de los anuncios de los anunciantes.</p>
+<h3>2.7 Propiedad intelectual</h3>
+<p>KURA, su nombre, su logotipo, su código y sus contenidos están protegidos. Te concedemos un derecho personal, no exclusivo y revocable de usar la aplicación. Tus datos siguen siendo tuyos.</p>
+<h3>2.8 Disponibilidad y limitación de responsabilidad</h3>
+<p>KURA se ofrece «tal cual», sin garantía de exactitud ni de disponibilidad continua. En la medida en que la ley lo permita, no somos responsables de los daños indirectos ni de las decisiones que tomes basándote en las estimaciones de la aplicación. Nada de lo dispuesto en estas condiciones limita los derechos que la ley te reconoce como consumidor.</p>
+<h3>2.9 Fin del servicio</h3>
+<p>Podemos suspender o eliminar una cuenta que incumpla estas condiciones. Puedes dejar de usar KURA en cualquier momento.</p>
+<h3>2.10 Legislación aplicable y modificaciones</h3>
+<p>Estas condiciones se rigen por las leyes aplicables en tu país de residencia, incluidas las normas de protección de los consumidores, que nada de lo dispuesto en estas condiciones deroga. Podemos modificar estas condiciones; el uso continuado de la aplicación tras una actualización supone su aceptación.</p>
+<h3>2.11 Contacto y soporte</h3>
+<p>Preguntas, soporte o solicitudes relacionadas con tus datos: fatnassim490@gmail.com.</p>
+</section>
+
+<section class="card intro" data-l="ar" dir="rtl" lang="ar">
+<p>KURA تطبيق للهاتف المحمول لتتبّع السعرات الحرارية والوجبات، ينشره Mohamed. لأي سؤال، راسلنا على: <bdi>fatnassim490@gmail.com</bdi>.</p>
+<p>آخر تحديث: 21 نوفمبر 2026.</p>
+</section>
+<section class="card legal" id="privacy-ar" data-l="ar" dir="rtl" lang="ar">
+<h2>1. سياسة الخصوصية</h2>
+<p>خصوصيتك تهمّنا. توضّح هذه الصفحة ما البيانات التي يستخدمها KURA، ولماذا، ومع أي خدمات، وكيف تحتفظ بالتحكّم فيها. نحن لا نبيع بياناتك أبدًا.</p>
+<h3>1.1 البيانات التي نعالجها</h3>
+<ul><li><strong>الحساب</strong>: عنوان البريد الإلكتروني وكلمة المرور (تُدار كلمة المرور بشكل آمن من قِبل مزوّد المصادقة لدينا، ولا نراها أبدًا بنص صريح).</li><li><strong>الملف الشخصي</strong>: الاسم الأول، والجنس، والعمر، والطول، والوزن الحالي ووزن البداية، والوزن المستهدف، والهدف، والوتيرة، وعدد مرات التمرين، والحساسية والتفضيلات الغذائية.</li><li><strong>السجل</strong>: الوجبات المسجَّلة (الاسم، والسعرات الحرارية، والمغذّيات الكبرى، والكميات، والتاريخ، وصورة الوجبة إن أضفتها)، وكمية الماء المستهلكة، وسجل الوزن، والأهداف.</li><li><strong>صور الوجبات</strong>: فقط عند استخدام المسح بالصورة، لتحليل محتوى الطبق.</li><li><strong>الخطوات اليومية</strong>: فقط إذا فعّلتَ الربط مع Apple Health أو Health Connect.</li><li><strong>المشتريات</strong>: معرّف المشترك وحالة اشتراكك في KURA Pro (لا نتلقى رقم بطاقتك أبدًا).</li><li><strong>الإعلانات</strong>: معرّفات الإعلانات الخاصة بالجهاز والبيانات التقنية المتعلقة بعرض الإعلانات المكافِئة (للمستخدمين المجانيين).</li><li><strong>البيانات التقنية</strong>: نوع الجهاز، وإصدار النظام، وسجلات الأخطاء اللازمة لحسن سير التطبيق.</li></ul>
+<h3>1.2 لماذا نستخدمها</h3>
+<ul><li>تقديم التطبيق: حساب أهدافك وعرض سجلك وإحصاءاتك وتاريخك.</li><li>مزامنة بياناتك وحفظها في حسابك لتجدها على جهاز آخر.</li><li>تحليل صور وجباتك والتعرّف على المنتجات الممسوحة.</li><li>إدارة اشتراك KURA Pro وعرض الإعلانات للمستخدمين المجانيين.</li><li>تأمين الخدمة (الحدّ من إساءة الاستخدام) وإصلاح الأخطاء.</li></ul>
+<p>الأساس القانوني (اللائحة العامة لحماية البيانات GDPR): تنفيذ العقد (تقديم التطبيق)، والموافقة (الصور، والصحة، والإعلانات المخصّصة عند اللزوم)، والمصلحة المشروعة (الأمان).</p>
+<h3>1.3 خدمات الأطراف الثالثة التي يستخدمها KURA</h3>
+<div class="table-wrap"><table><thead><tr><th>الخدمة</th><th>الدور</th><th>البيانات المعنية</th></tr></thead><tbody><tr><td data-label="الخدمة">Supabase</td><td data-label="الدور">الحساب وقاعدة البيانات والتخزين ووظائف الخادم</td><td data-label="البيانات المعنية">البريد الإلكتروني، والملف الشخصي، والوجبات، والوزن، وصور الوجبات المرسلة للتحليل</td></tr><tr><td data-label="الخدمة">Google Gemini (الذكاء الاصطناعي)</td><td data-label="الدور">تحليل صور الوجبات والملصقات الغذائية</td><td data-label="البيانات المعنية">صورة تُرسل عبر خوادمنا، دون اسمك أو بريدك الإلكتروني</td></tr><tr><td data-label="الخدمة">Apple HealthKit / Google Health Connect</td><td data-label="الدور">قراءة اختيارية لخطواتك</td><td data-label="البيانات المعنية">عدد خطوات اليوم (للقراءة فقط، على جهازك)</td></tr><tr><td data-label="الخدمة">Google AdMob</td><td data-label="الدور">إعلانات مكافِئة للمستخدمين المجانيين</td><td data-label="البيانات المعنية">معرّف الإعلانات، والبيانات التقنية للجهاز</td></tr><tr><td data-label="الخدمة">RevenueCat</td><td data-label="الدور">إدارة اشتراكات KURA Pro</td><td data-label="البيانات المعنية">معرّف المشترك، وحالة الشراء وسجله</td></tr><tr><td data-label="الخدمة">Open Food Facts</td><td data-label="الدور">المعلومات الغذائية للرموز الشريطية</td><td data-label="البيانات المعنية">رقم الرمز الشريطي الممسوح</td></tr><tr><td data-label="الخدمة">Unsplash</td><td data-label="الدور">صور توضيحية للوصفات</td><td data-label="البيانات المعنية">لا توجد أي بيانات شخصية</td></tr></tbody></table></div>
+<p>تطبّق كل خدمة من هذه الخدمات سياسة الخصوصية الخاصة بها.</p>
+<h3>1.4 تفاصيل مهمة</h3>
+<ul><li><strong>تحليل الصور بالذكاء الاصطناعي</strong>: تُرسل الصورة إلى خوادمنا ثم إلى Google Gemini لتقدير الوجبة فقط. ولا تُستخدم لأغراض إعلانية. والتحليل مجرّد تقدير استرشادي.</li><li><strong>Apple Health وHealth Connect</strong>: الربط اختياري وللقراءة فقط. يقرأ KURA خطواتك فقط لعرضها. لا تُباع هذه البيانات، ولا تُستخدم للإعلان أو التسويق، ولا تُشارَك مع وسطاء البيانات. يمكنك سحب الإذن في أي وقت من إعدادات هاتفك.</li><li><strong>الإعلانات</strong>: يمكن للمستخدمين المجانيين مشاهدة إعلان قصير مكافِئ لفتح نتيجة مسح. يزيل KURA Pro الإعلانات. يمكنك إدارة معرّف الإعلانات من إعدادات جهازك (تقييد تتبّع الإعلانات، أو رفض التتبّع على iOS).</li><li><strong>التذكيرات</strong>: إشعارات التذكير محلية ومجدولة على جهازك واختيارية. أنت تحدّد الأوقات ويمكنك إيقافها في أي وقت.</li><li><strong>دون اتصال</strong>: تبقى بعض البيانات مخزّنة على جهازك. تتطلب ميزات المسح اتصالًا بالإنترنت.</li></ul>
+<h3>1.5 مدة الاحتفاظ</h3>
+<p>نحتفظ ببياناتك ما دام حسابك موجودًا. إذا حذفتَ حسابك، تُحذف بيانات الحساب والملف الشخصي والسجل والوزن وصورك من خوادمنا. وقد يُحتفظ ببعض المعلومات لمدة أطول إذا اقتضى القانون ذلك (مثل إثباتات الشراء التي تديرها Apple وGoogle وRevenueCat).</p>
+<h3>1.6 حذف حسابك وبياناتك</h3>
+<p>يمكنك حذف حسابك وجميع بياناتك مباشرة من التطبيق: <strong>الملف الشخصي ← حذف حسابي</strong>. الحذف نهائي. إذا تعذّر عليك الوصول إلى التطبيق، فراسل <bdi>fatnassim490@gmail.com</bdi> من عنوان بريد حسابك وسنحذف حسابك.</p>
+<p>إذا كان لديك اشتراك في KURA Pro، فإن حذف حسابك لا يلغيه: ألغِه من إعدادات App Store أو Google Play.</p>
+<h3>1.7 حقوقك</h3>
+<p>بحسب بلدك (اللائحة العامة لحماية البيانات في الاتحاد الأوروبي، أو قوانين محلية أخرى)، يمكنك طلب الاطّلاع على بياناتك أو تصحيحها أو حذفها أو تقييد معالجتها أو نقلها، والاعتراض على بعض أنواع المعالجة. ويمكنك سحب موافقتك في أي وقت. للتواصل: <bdi>fatnassim490@gmail.com</bdi>. ويمكنك أيضًا مراجعة هيئة حماية البيانات في بلدك.</p>
+<h3>1.8 التحويلات الدولية</h3>
+<p>قد يعالج مزوّدو الخدمة لدينا البيانات خارج بلدك، ولا سيما في الولايات المتحدة. وفي هذه الحالة تُطبَّق ضمانات مناسبة (بنود تعاقدية نموذجية أو آليات مكافئة).</p>
+<h3>1.9 الأمان</h3>
+<p>الاتصالات مشفّرة (HTTPS). لا يصل كل مستخدم إلا إلى بياناته الخاصة، وتُحمى الوظائف الحسّاسة بالمصادقة وبحدود الاستخدام. لا يوجد نظام معصوم من الخطأ، لكننا نأخذ الأمان على محمل الجد.</p>
+<h3>1.10 الحد الأدنى للسن</h3>
+<p>KURA موجّه للأشخاص الذين يبلغون 13 عامًا فأكثر (أو الحد الأدنى لسن الموافقة الرقمية في بلدك إن كان أعلى). نحن لا نجمع عن علم بيانات أطفال أصغر سنًا. وإذا كنت تعتقد أن طفلًا أرسل إلينا بيانات، فتواصل معنا لنحذفها.</p>
+<h3>1.11 التعديلات</h3>
+<p>قد نحدّث هذه السياسة. وفي حال حدوث تغيير مهم، سنُعلمك به داخل التطبيق. ويظهر تاريخ آخر تحديث في أعلى هذه الصفحة.</p>
+</section>
+<section class="card legal" id="terms-ar" data-l="ar" dir="rtl" lang="ar">
+<h2>2. شروط الاستخدام</h2>
+<p>باستخدامك KURA فإنك توافق على هذه الشروط. وإذا كنت لا توافق عليها، فلا تستخدم التطبيق.</p>
+<h3>2.1 الخدمة</h3>
+<p>KURA أداة عامة لتتبّع التغذية: سجل الوجبات، وتقدير السعرات الحرارية والمغذّيات الكبرى، والإحصاءات، وأفكار الوصفات، والتذكيرات. بعض الميزات مجانية، وبعضها الآخر مخصّص لمشتركي KURA Pro.</p>
+<h3>2.2 تنبيه طبي</h3>
+<p>لا يقدّم KURA نصيحة طبية ولا تشخيصًا ولا علاجًا. الأهداف والسعرات الحرارية والمغذّيات الكبرى وتحليلات الصور هي <strong>تقديرات استرشادية</strong> قد تحتوي على أخطاء. ولا يحلّ KURA محلّ رأي الطبيب أو أخصائي التغذية أو أي مختص صحي آخر. استشر مختصًا قبل تغيير نظامك الغذائي أو نشاطك البدني، خاصة إذا كنتِ حاملًا، أو كنت تعاني من مرض أو اضطراب في الأكل أو حساسية، أو تتبع علاجًا. لا تؤجّل استشارة طبية بسبب ما تقرؤه في التطبيق. وفي حالة الطوارئ، اتصل بخدمات الطوارئ.</p>
+<h3>2.3 حسابك</h3>
+<p>أنت مسؤول عن دقة المعلومات التي تقدّمها وعن سرّية كلمة مرورك. يجب ألا يقل عمرك عن 13 عامًا (أو الحد الأدنى المطلوب في بلدك). ويمكنك حذف حسابك في أي وقت من <strong>الملف الشخصي ← حذف حسابي</strong>.</p>
+<h3>2.4 الاستخدام المقبول</h3>
+<p>تتعهّد بعدم: إساءة استخدام التطبيق أو خدماته (مثل التحايل على الإعلانات المكافِئة أو على الاشتراك)، أو محاولة الوصول إلى بيانات مستخدمين آخرين، أو إرسال محتوى غير قانوني أو لا علاقة له بالغذاء، أو إثقال خوادمنا بطلبات آلية.</p>
+<h3>2.5 اشتراك KURA Pro (يتجدد تلقائيًا)</h3>
+<ul><li><strong>العروض</strong>: يُقدَّم KURA Pro باشتراك شهري أو سنوي. تُعتمد الأسعار المعروضة في التطبيق قبل الشراء، وقد تختلف بحسب بلدك والضرائب.</li><li><strong>الدفع</strong>: يُخصم المبلغ من حسابك في Apple (App Store) أو Google Play عند تأكيد الشراء.</li><li><strong>التجديد التلقائي</strong>: يتجدد الاشتراك تلقائيًا لمدة مماثلة وبالسعر نفسه، ما لم تلغِه قبل 24 ساعة على الأقل من نهاية الفترة الحالية. ويُخصم المبلغ من حسابك خلال الـ 24 ساعة التي تسبق نهاية الفترة.</li><li><strong>الإدارة والإلغاء</strong>: يمكنك إدارة اشتراكك أو إلغاؤه من إعدادات حساب Apple (الإعدادات ← اسمك ← الاشتراكات) أو من Google Play (المدفوعات والاشتراكات ← الاشتراكات). إن حذف التطبيق أو حذف حسابك في KURA لا يلغي الاشتراك.</li><li><strong>المبالغ المستردة</strong>: تعالجها Apple أو Google وفق قواعدهما. ولا يمكننا رد مبلغ عملية شراء تمت عبر أحد المتاجر مباشرةً.</li><li><strong>الفترة التجريبية</strong>: إذا عُرضت فترة تجريبية مجانية، فسيُشار إليها قبل الشراء، ويبدأ الاشتراك المدفوع بنهاية الفترة التجريبية ما لم تلغِه قبل ذلك.</li><li><strong>حق العدول (الاتحاد الأوروبي)</strong>: بالنسبة للمحتوى الرقمي الذي يُقدَّم فورًا، فإنك تقرّ بأن التنفيذ يبدأ منذ لحظة الشراء، ضمن الحدود التي ينص عليها القانون وقواعد المتجر.</li></ul>
+<h3>2.6 الإعلانات</h3>
+<p>قد يشاهد المستخدمون المجانيون إعلانات مكافِئة لفتح نتائج المسح. وتقدّم Google AdMob هذه الإعلانات. ونحن لا نتحكم في محتوى إعلانات المعلنين.</p>
+<h3>2.7 الملكية الفكرية</h3>
+<p>KURA واسمه وشعاره وشيفرته ومحتوياته محمية. ونمنحك حقًا شخصيًا غير حصري وقابلًا للإلغاء في استخدام التطبيق. وتبقى بياناتك ملكًا لك.</p>
+<h3>2.8 التوافر وحدود المسؤولية</h3>
+<p>يُقدَّم KURA «كما هو»، دون ضمان للدقة أو للتوافر المستمر. وفي الحدود التي يسمح بها القانون، لا نتحمل المسؤولية عن الأضرار غير المباشرة ولا عن القرارات التي تتخذها استنادًا إلى تقديرات التطبيق. ولا يقيّد أي شيء في هذه الشروط الحقوق التي يمنحك إياها القانون بصفتك مستهلكًا.</p>
+<h3>2.9 إنهاء الخدمة</h3>
+<p>يجوز لنا تعليق أي حساب يخالف هذه الشروط أو حذفه. ويمكنك التوقف عن استخدام KURA في أي وقت.</p>
+<h3>2.10 القانون الواجب التطبيق والتعديلات</h3>
+<p>تخضع هذه الشروط للقوانين المعمول بها في بلد إقامتك، بما فيها قواعد حماية المستهلك التي لا ينتقص منها أي شيء في هذه الشروط. ويجوز لنا تعديل هذه الشروط؛ ويُعدّ استمرارك في استخدام التطبيق بعد أي تحديث قبولًا لها.</p>
+<h3>2.11 التواصل والدعم</h3>
+<p>للأسئلة أو الدعم أو الطلبات المتعلقة ببياناتك: <bdi>fatnassim490@gmail.com</bdi>.</p>
+</section>
+</main>
+<footer>© KURA · Mohamed</footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.className = root.className.replace("no-js", "").trim();
+
+  var TITLES = {
+    fr: "KURA — Politique de confidentialité et Conditions d'utilisation",
+    en: "KURA — Privacy Policy and Terms of Service",
+    es: "KURA — Política de privacidad y Condiciones de uso",
+    ar: "KURA — سياسة الخصوصية وشروط الاستخدام"
+  };
+  var LANGS = { fr: 1, en: 1, es: 1, ar: 1 };
+
+  function setLang(lang, persist) {
+    if (!LANGS[lang]) lang = "fr";
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang);
+    document.title = TITLES[lang];
+    var btns = document.querySelectorAll("[data-set-lang]");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-set-lang") === lang ? "true" : "false");
+    }
+    if (persist) { try { localStorage.setItem("kura-legal-lang", lang); } catch (e) {} }
+    if (typeof RX !== "undefined" && RX) { renderReset(); if (root.classList.contains("reset-mode")) document.title = "KURA — " + rl().title; }
+  }
+
+  // Langue : ?lang=en dans l'URL, sinon choix mémorisé, sinon français par défaut.
+  var initial = "fr";
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var saved = localStorage.getItem("kura-legal-lang");
+    if (LANGS[q]) initial = q;
+    else if (LANGS[saved]) initial = saved;
+  } catch (e) {}
+  // Liens génériques #privacy / #terms → section de la langue active.
+  var generic = location.hash.replace("#", "");
+  if (generic === "privacy" || generic === "terms") {
+    var el = document.getElementById(generic + "-" + initial);
+    if (el) setTimeout(function () { el.scrollIntoView(); }, 50);
+  }
+  // Lien direct vers une section d'une langue (#privacy-en, #terms-es, #privacy-ar…) → cette langue.
+  var hm = /^#(?:privacy|terms)-(fr|en|es|ar)$/.exec(location.hash);
+  if (hm) initial = hm[1];
+  setLang(initial, false);
+
+  var btns = document.querySelectorAll("[data-set-lang]");
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener("click", function () {
+      setLang(this.getAttribute("data-set-lang"), true);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+
+  /* ====== Réinitialisation du mot de passe Supabase ====== */
+  var SUPABASE_URL = "https://blhvdbwdygmkyebeqtft.supabase.co";
+  var SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJsaHZkYndkeWdta3llYmVxdGZ0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQyNTE4NDksImV4cCI6MjEwOTgyNzg0OX0.4GFnZ07WGufW2O4nCE5c_l7leNTjuaQOuCn0nr2vy-Y"; // clé publique « anon » (faite pour être dans une page web)
+  var MIN_PW = 6;
+  var RX = {
+    fr: {
+      title: "Nouveau mot de passe", intro: "Choisis un nouveau mot de passe pour ton compte KURA.",
+      l1: "NOUVEAU MOT DE PASSE", l2: "CONFIRMER LE MOT DE PASSE", show: "Afficher", hide: "Masquer", submit: "Enregistrer",
+      saving: "Enregistrement…", short: "Le mot de passe doit contenir au moins 6 caractères.", mismatch: "Les deux mots de passe ne sont pas identiques.",
+      done: "C'est fait", doneMsg: "Ton mot de passe a été mis à jour. Tu peux maintenant retourner dans l'application KURA et te connecter avec ton nouveau mot de passe.",
+      expired: "Ce lien a expiré ou n'est plus valide. Retourne dans l'application KURA, touche « Mot de passe oublié ? » et demande un nouveau lien.",
+      same: "Choisis un mot de passe différent de l'ancien.", weak: "Ce mot de passe est trop faible. Choisis-en un plus long ou plus varié.",
+      net: "Connexion impossible. Vérifie ton réseau et réessaie.", generic: "La mise à jour a échoué. Réessaie ou demande un nouveau lien depuis l'application.",
+      notopen: "Ce lien ne peut pas être utilisé ici. Retourne dans l'application KURA et demande un nouveau lien avec « Mot de passe oublié ? ».",
+      detail: "Détail :", netDetail: "Erreur réseau"
+    },
+    en: {
+      title: "New password", intro: "Choose a new password for your KURA account.",
+      l1: "NEW PASSWORD", l2: "CONFIRM PASSWORD", show: "Show", hide: "Hide", submit: "Save",
+      saving: "Saving…", short: "Your password must be at least 6 characters long.", mismatch: "The two passwords don't match.",
+      done: "All set", doneMsg: "Your password has been updated. You can now go back to the KURA app and sign in with your new password.",
+      expired: "This link has expired or is no longer valid. Go back to the KURA app, tap “Forgot password?” and request a new link.",
+      same: "Please choose a password different from your old one.", weak: "This password is too weak. Choose a longer or more varied one.",
+      net: "Couldn't connect. Check your network and try again.", generic: "The update failed. Try again or request a new link from the app.",
+      notopen: "This link can't be used here. Go back to the KURA app and request a new link with “Forgot password?”.",
+      detail: "Details:", netDetail: "Network error"
+    },
+    es: {
+      title: "Nueva contraseña", intro: "Elige una nueva contraseña para tu cuenta KURA.",
+      l1: "NUEVA CONTRASEÑA", l2: "CONFIRMAR CONTRASEÑA", show: "Mostrar", hide: "Ocultar", submit: "Guardar",
+      saving: "Guardando…", short: "La contraseña debe tener al menos 6 caracteres.", mismatch: "Las dos contraseñas no coinciden.",
+      done: "Todo listo", doneMsg: "Tu contraseña se ha actualizado. Ya puedes volver a la aplicación KURA e iniciar sesión con tu nueva contraseña.",
+      expired: "Este enlace ha caducado o ya no es válido. Vuelve a la aplicación KURA, toca «¿Olvidaste tu contraseña?» y solicita un nuevo enlace.",
+      same: "Elige una contraseña diferente de la anterior.", weak: "Esta contraseña es demasiado débil. Elige una más larga o más variada.",
+      net: "No se pudo conectar. Comprueba tu red e inténtalo de nuevo.", generic: "La actualización ha fallado. Inténtalo de nuevo o solicita un nuevo enlace desde la aplicación.",
+      notopen: "Este enlace no se puede usar aquí. Vuelve a la aplicación KURA y solicita un nuevo enlace con «¿Olvidaste tu contraseña?».",
+      detail: "Detalle:", netDetail: "Error de red"
+    },
+    ar: {
+      title: "كلمة مرور جديدة", intro: "اختر كلمة مرور جديدة لحسابك في KURA.",
+      l1: "كلمة المرور الجديدة", l2: "تأكيد كلمة المرور", show: "إظهار", hide: "إخفاء", submit: "حفظ",
+      saving: "جارٍ الحفظ…", short: "يجب أن تتكوّن كلمة المرور من 6 أحرف على الأقل.", mismatch: "كلمتا المرور غير متطابقتين.",
+      done: "تمّ بنجاح", doneMsg: "تم تحديث كلمة المرور. يمكنك الآن العودة إلى تطبيق KURA وتسجيل الدخول بكلمة المرور الجديدة.",
+      expired: "انتهت صلاحية هذا الرابط أو لم يعد صالحًا. ارجع إلى تطبيق KURA، واضغط على «هل نسيت كلمة المرور؟» واطلب رابطًا جديدًا.",
+      same: "اختر كلمة مرور مختلفة عن السابقة.", weak: "كلمة المرور هذه ضعيفة جدًا. اختر كلمة أطول أو أكثر تنوعًا.",
+      net: "تعذّر الاتصال. تحقّق من الشبكة وحاول مرة أخرى.", generic: "فشل التحديث. حاول مرة أخرى أو اطلب رابطًا جديدًا من التطبيق.",
+      notopen: "لا يمكن استخدام هذا الرابط هنا. ارجع إلى تطبيق KURA واطلب رابطًا جديدًا عبر «هل نسيت كلمة المرور؟».",
+      detail: "التفاصيل:", netDetail: "خطأ في الشبكة"
+    }
+  };
+  var rState = { token: null, done: false, blocked: null, pending: null }; // blocked = clé de message d'erreur bloquante
+  function rl() { return RX[root.getAttribute("data-lang")] || RX.fr; }
+  function el(id) { return document.getElementById(id); }
+  function showMsg(kind, text) { var m = el("r-msg"); m.className = "reset-msg " + kind; m.textContent = text; m.setAttribute("data-key", text ? kind : ""); }
+  var lastMsgKey = null;
+  function setMsg(kind, key, detail) { lastMsgKey = key ? { kind: kind, key: key, detail: detail || "" } : null; renderReset(); }
+
+  function renderReset() {
+    var L = rl(), pw = el("pw1");
+    var dirv = root.getAttribute("data-lang") === "ar" ? "rtl" : "ltr";
+    ["r-title", "r-intro", "r-l1", "r-l2", "r-msg"].forEach(function (id) { el(id).setAttribute("dir", dirv); });
+    el("r-title").textContent = rState.done ? L.done : L.title;
+    el("r-intro").textContent = rState.done ? "" : L.intro;
+    el("r-l1").textContent = L.l1; el("r-l2").textContent = L.l2;
+    el("r-show").textContent = pw.type === "password" ? L.show : L.hide;
+    var btn = el("reset-submit"); btn.textContent = btn.disabled && !rState.blocked ? L.saving : L.submit;
+    el("reset-form").style.display = (rState.done || rState.blocked) ? "none" : "block";
+    var m = el("r-msg");
+    if (lastMsgKey) { m.className = "reset-msg " + lastMsgKey.kind; m.textContent = L[lastMsgKey.key] + (lastMsgKey.detail ? "\n" + L.detail + " " + lastMsgKey.detail : ""); m.style.whiteSpace = "pre-line"; }
+    else { m.className = "reset-msg"; m.textContent = ""; }
+  }
+
+  function parseParams(str) { var o = {}; try { new URLSearchParams(str).forEach(function (v, k) { o[k] = v; }); } catch (e) {} return o; }
+  /* Erreur renvoyée par Supabase → texte lisible (le vrai message, jamais un message générique) */
+  function errText(data, status) {
+    var d = data || {};
+    var t = d.msg || d.message || d.error_description || d.error || "";
+    var c = d.error_code || d.code || "";
+    return ((c ? c + " — " : "") + (t || "")).trim() + (status ? " (HTTP " + status + ")" : "");
+  }
+  function readJson(res) { return res.json().catch(function () { return {}; }).then(function (data) { return { ok: res.ok, status: res.status, data: data }; }); }
+
+  /* Flux PKCE : ?code=… — l'échange exige le « code_verifier » créé là où la demande a été faite. */
+  function findVerifier() {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && /code-verifier$/.test(k)) {
+          var v = localStorage.getItem(k) || "";
+          try { v = JSON.parse(v); } catch (e) {}
+          return String(v).split("/")[0];
+        }
+      }
+    } catch (e) {}
+    return null;
+  }
+  function exchangeCode(code) {
+    var verifier = findVerifier();
+    if (!verifier) { rState.blocked = "notopen"; setMsg("err", "notopen"); el("reset-submit").disabled = true; return; }
+    el("reset-submit").disabled = true;
+    fetch(SUPABASE_URL + "/auth/v1/token?grant_type=pkce", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "apikey": SUPABASE_KEY },
+      body: JSON.stringify({ auth_code: code, code_verifier: verifier })
+    }).then(readJson).then(function (r) {
+      if (r.ok && r.data && r.data.access_token) { rState.token = r.data.access_token; el("reset-submit").disabled = false; setMsg(null, null); }
+      else { rState.blocked = "expired"; setMsg("err", "expired", errText(r.data, r.status)); }
+    }).catch(function (e) { rState.blocked = "notopen"; setMsg("err", "net", (rl().netDetail) + ": " + (e && e.message ? e.message : e)); });
+  }
+
+  (function detectRecovery() {
+    var h = parseParams(location.hash.replace(/^#/, ""));
+    var q = parseParams(location.search);
+    var isRecovery = (h.type === "recovery" && h.access_token) || h.error_code || h.error || q.code || q.token_hash || q.error_code || q.error;
+    if (!isRecovery) return;
+    root.classList.add("reset-mode");
+    var code = q.code || null, detail = "";
+    if (h.type === "recovery" && h.access_token) { rState.token = h.access_token; } // flux Implicit
+    else if (h.error_code || h.error || q.error_code || q.error) {
+      rState.blocked = "expired";
+      detail = (h.error_description || q.error_description || h.error || q.error || "").replace(/\+/g, " ") + ((h.error_code || q.error_code) ? " [" + (h.error_code || q.error_code) + "]" : "");
+    }
+    else if (code) { rState.pending = code; } // flux PKCE
+    else { rState.blocked = "notopen"; }
+    // On retire le jeton / le code de la barre d'adresse (ils restent uniquement en mémoire).
+    try { history.replaceState(null, "", location.pathname); } catch (e) {}
+    if (rState.blocked) setMsg("err", rState.blocked, detail);
+    el("reset-submit").disabled = !!rState.blocked || !!rState.pending;
+    renderReset();
+    document.title = "KURA — " + rl().title;
+    if (rState.pending) exchangeCode(rState.pending);
+  })();
+
+  el("reset-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (rState.done || rState.blocked || el("reset-submit").disabled) return;
+    var a = el("pw1").value, b = el("pw2").value;
+    if (a.length < MIN_PW) { setMsg("err", "short"); return; }
+    if (a !== b) { setMsg("err", "mismatch"); return; }
+    setMsg(null, null);
+    var btn = el("reset-submit"); btn.disabled = true; renderReset();
+    fetch(SUPABASE_URL + "/auth/v1/user", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json", "apikey": SUPABASE_KEY, "Authorization": "Bearer " + rState.token },
+      body: JSON.stringify({ password: a })
+    }).then(readJson).then(function (r) {
+      if (r.ok) {
+        rState.done = true; rState.token = null; el("pw1").value = ""; el("pw2").value = "";
+        setMsg("ok", "doneMsg"); return;
+      }
+      var code = (r.data && (r.data.error_code || r.data.code)) || "", msg = String((r.data && (r.data.msg || r.data.message || r.data.error_description)) || "");
+      var key = "generic";
+      if (r.status === 401 || r.status === 403 || /jwt|expired|session|invalid.*token/i.test(code + " " + msg)) { key = "expired"; rState.blocked = "expired"; }
+      else if (code === "same_password" || /different from the old/i.test(msg)) key = "same";
+      else if (code === "weak_password" || /weak|at least/i.test(msg)) key = "weak";
+      btn.disabled = !!rState.blocked;
+      setMsg("err", key, errText(r.data, r.status)); // on affiche aussi le vrai message de Supabase
+    }).catch(function (e) {
+      btn.disabled = false;
+      setMsg("err", "net", rl().netDetail + ": " + (e && e.message ? e.message : e));
+    });
+  });
+  document.querySelector("[data-toggle-pw]").addEventListener("click", function () {
+    var t = el("pw1").type === "password" ? "text" : "password";
+    el("pw1").type = t; el("pw2").type = t; renderReset();
+  });
+
+  // Surligne les champs entre crochets tant qu'ils n'ont pas été remplacés.
+  var re = /\[[A-ZÉ_]{3,}\]/g;
+  var walker = document.createTreeWalker(document.querySelector("main"), NodeFilter.SHOW_TEXT, null);
+  var nodes = [], n;
+  while ((n = walker.nextNode())) { if (re.test(n.nodeValue)) nodes.push(n); re.lastIndex = 0; }
+  nodes.forEach(function (node) {
+    var frag = document.createDocumentFragment(), text = node.nodeValue, last = 0, m;
+    re.lastIndex = 0;
+    while ((m = re.exec(text))) {
+      frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var s = document.createElement("span"); s.className = "ph"; s.textContent = m[0]; frag.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    frag.appendChild(document.createTextNode(text.slice(last)));
+    node.parentNode.replaceChild(frag, node);
+  });
+})();
+</script>
+</body>
+</html>
